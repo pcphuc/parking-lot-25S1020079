@@ -12,6 +12,12 @@ def gui_xe(bien_so, loai, gio_vao):
     for xe in bai_xe:
         if xe["bien_so"] == bien_so:
             return False
+    xe_moi = {
+        "bien_so": bien_so,
+        "loai": loai,
+        "gio_vao": gio_vao
+    }
+    bai_xe.append(xe_moi)
     return True
 
 def xem_bai_xe():
